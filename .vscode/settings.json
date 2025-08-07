@@ -1,0 +1,14 @@
+{
+    "godotTools.editorPath.godot4": "/Applications/Godot.app",
+    "editor.renderWhitespace": "boundary",
+    "editor.renderControlCharacters": true,
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "editor.insertSpaces": false,
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "workbench.colorCustomizations": {
+        "editorWhitespace.foreground": "#606060"
+    }
+}
